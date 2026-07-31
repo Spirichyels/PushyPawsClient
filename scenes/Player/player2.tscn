@@ -1,6 +1,6 @@
 [gd_scene load_steps=12 format=4 uid="uid://bbrqy4xvh12ax"]
 
-[ext_resource type="Script" uid="uid://dmeby4igbo2l5" path="res://scenes/Player/player.gd" id="1_1fi4u"]
+[ext_resource type="Script" uid="uid://dmeby4igbo2l5" path="res://scenes/Player/player3.gd" id="1_1fi4u"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kk62l"]
 radius = 0.46240234

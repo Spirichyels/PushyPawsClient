@@ -1,4 +1,4 @@
-extends CharacterBody3D
+extends Node3D
 
 @onready var id_label: Label3D = $IdLabel
 @onready var camera_3d: Camera3D = $Camera3D
@@ -72,60 +72,38 @@ func _input(event: InputEvent) -> void:
 
 func set_id_label(newId):
 	id_label.text = str(newId)
-
-
+	
 func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	
 
-
+	
 func _physics_process(delta):
-	if not Network.connected or Network.my_id == -1:
-		return
-		
 	if Network.local_player != self:
 		return
-		
-	if Input.is_action_just_pressed("jump"):
-		Network.send_jump()
-		
 	
+	# Отправляем ввод на сервер (сервер двигает)
 	_camera_update()
 	
 	var input_dir = Input.get_vector("leftA", "rightD", "downS", "upW")
-	
-	
-	
 	var cam_forward = -camera_3d.global_transform.basis.z
 	cam_forward.y = 0
 	cam_forward = cam_forward.normalized()
 	var cam_right = camera_3d.global_transform.basis.x
 	cam_right.y = 0
 	cam_right = cam_right.normalized()
-	
 	var move_dir = (cam_forward * input_dir.y + cam_right * input_dir.x).normalized()
-	
-	## Плавный поворот в сторону движения
-	#if move_dir.length() > 0.1:
-		#var target_yaw = atan2(move_dir.x, move_dir.z)
-		#rotation.y = lerp_angle(rotation.y, target_yaw, delta * 15.0)
-		
-	var target_yaw = deg_to_rad(camera_yaw)
-	rotation.y = lerp_angle(rotation.y, target_yaw, delta * 15.0)
-	
-	if input_dir != Vector2.ZERO:
-		#print("move_dir: ", move_dir, " input_dir: ", input_dir)
-		pass
-		
-
-	
 	Network.send_input(move_dir.x, move_dir.z)
 	
-	print_timer += delta
-	if print_timer > 0.5:
-		#print("rotation.y=", rotation.y, " last_sent=", last_sent_rotation)
-		print_timer = 0.0
+	# Поворот за камерой
+	var target_yaw = deg_to_rad(camera_yaw)
+	rotation.y = lerp(rotation.y, target_yaw, delta * 60.0)
 	
+	# Прыжок
+	if Input.is_action_just_pressed("jump"):
+		Network.send_jump()
 	
+	# Отправка поворота
 	rotation_sync_timer += delta
 	if rotation_sync_timer > 0.1:
 		rotation_sync_timer = 0.0
