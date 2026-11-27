@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Effects/Blink/blink_visual.gd" id="script"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_anq5e"]
+shading_mode = 0
+albedo_color = Color(0.98, 0.46, 0.92, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_l0haq"]
+inner_radius = 0.655
+outer_radius = 0.82
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u5d7a"]
+shading_mode = 0
+albedo_color = Color(0.98, 0.46, 0.92, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_irjrj"]
+inner_radius = 0.655
+outer_radius = 0.82
+
+[node name="Swap" type="Node3D"]
+script = ExtResource("script")
+
+[node name="Destination" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_anq5e")
+mesh = SubResource("TorusMesh_l0haq")
+
+[node name="Origin" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_u5d7a")
+mesh = SubResource("TorusMesh_irjrj")

@@ -1,0 +1,27 @@
+{
+  "id": "Labyrinth",
+  "name": "Labyrinth",
+  "kind": "maze",
+  "scene": "res://Maps/Labyrinth/Labyrinth.tscn",
+  "surface_y": 10.5,
+  "outer_radius": 75,
+  "spawn_radius": 8,
+  "safe_void": false,
+  "cells": 21,
+  "cell_size": 5,
+  "seed": 18024,
+  "wall_height": 4.2,
+  "wall_thickness": 0.65,
+  "loop_probability": 0.1,
+  "trap_probability": 0.6,
+  "breakable_probability": 0.22,
+  "breakable_health": 60,
+  "spikes": {
+    "damage_per_second": 16,
+    "tick_interval": 0.5
+  },
+  "lava_settings": "res://Data/Hazards/lava.json",
+  "randomize_each_round": true,
+  "breakable_floor_probability": 0.12,
+  "breakable_floor_health": 60
+}

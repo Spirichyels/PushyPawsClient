@@ -1,0 +1,7 @@
+{
+  "id": "ginger",
+  "scene": "res://Skins/Ginger/Ginger.tscn",
+  "name": "Рыжий кот",
+  "price": 250,
+  "color": "#ff8038"
+}

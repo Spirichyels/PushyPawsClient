@@ -1,0 +1,7 @@
+{
+  "id": "scarlet",
+  "name": "Алый кот",
+  "color": "#ec4d5c",
+  "price": 450,
+  "scene": "res://Skins/Scarlet/Scarlet.tscn"
+}

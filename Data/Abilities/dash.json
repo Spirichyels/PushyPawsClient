@@ -1,0 +1,145 @@
+{
+  "id": "dash",
+  "name": "Боевой рывок",
+  "kind": "dash",
+  "icon": "dash",
+  "color": "#ffc888",
+  "description": "Рывок по направлению взгляда, в том числе вверх или вниз. Ранит и толкает врагов один раз. Столкновение останавливает рывок и повреждает треснувшую стену.",
+  "targeting": "direction",
+  "levels": [
+    {
+      "damage": 2.5,
+      "knockback": 500,
+      "cooldown": 14,
+      "range": 6.0,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 80
+    },
+    {
+      "damage": 5.0,
+      "knockback": 530,
+      "cooldown": 13,
+      "range": 7,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 140
+    },
+    {
+      "damage": 8.0,
+      "knockback": 570,
+      "cooldown": 12,
+      "range": 8,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 190
+    },
+    {
+      "damage": 10.0,
+      "knockback": 610,
+      "cooldown": 11,
+      "range": 9,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 250
+    },
+    {
+      "damage": 12.5,
+      "knockback": 660,
+      "cooldown": 10,
+      "range": 10,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 310
+    },
+    {
+      "damage": 15.0,
+      "knockback": 720,
+      "cooldown": 9,
+      "range": 11,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 380
+    },
+    {
+      "damage": 17.5,
+      "knockback": 780,
+      "cooldown": 8,
+      "range": 12,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 460
+    },
+    {
+      "damage": 20.0,
+      "knockback": 850,
+      "cooldown": 7,
+      "range": 13,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 550
+    },
+    {
+      "damage": 22.5,
+      "knockback": 920,
+      "cooldown": 6,
+      "range": 14,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 650
+    },
+    {
+      "damage": 35.0,
+      "knockback": 1000,
+      "cooldown": 3,
+      "range": 20,
+      "dash_speed": 22.0,
+      "hit_radius": 1.25,
+      "cost": 760
+    }
+  ],
+  "cast_time": 0.25,
+  "recovery_time": 0.28,
+  "cast_animation": "dash",
+  "movement_during_cast": 1.0,
+  "interrupt_on_knockback": false,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage"
+      ]
+    },
+    {
+      "id": "knockback",
+      "name": "Толчок",
+      "fields": [
+        "knockback"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Дальность применения",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "aim_3d": true,
+  "aim_at_release": true,
+  "cast_input": {
+    "aim": "direction_3d",
+    "activation": "press"
+  }
+}

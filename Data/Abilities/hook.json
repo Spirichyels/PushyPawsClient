@@ -1,0 +1,196 @@
+{
+  "id": "hook",
+  "name": "Крюк",
+  "kind": "hook",
+  "icon": "hook",
+  "color": "#ffd479",
+  "description": "Мгновенный бросок широкого крюка: полёт 36 м/с, можно поймать несколько врагов. Притягивает их к тебе и ещё 2 с удерживает рядом, следуя за тобой. Самого игрока не перемещает. Стены прерывают притяжение; вверх тянет слабее.",
+  "targeting": "direction",
+  "levels": [
+    {
+      "cost": 90,
+      "damage": 1.5,
+      "knockback": 0.0,
+      "cooldown": 25,
+      "range": 16.0,
+      "projectile_speed": 36.0,
+      "pull_speed": 18.0,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 150,
+      "damage": 2.5,
+      "knockback": 0.0,
+      "cooldown": 20,
+      "range": 16.9,
+      "projectile_speed": 36.0,
+      "pull_speed": 18.8,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 240,
+      "damage": 3.5,
+      "knockback": 0.0,
+      "cooldown": 18,
+      "range": 18.0,
+      "projectile_speed": 36.0,
+      "pull_speed": 19.7,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 280,
+      "damage": 5.0,
+      "knockback": 0.0,
+      "cooldown": 17,
+      "range": 19.2,
+      "projectile_speed": 36.0,
+      "pull_speed": 20.8,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 320,
+      "damage": 8.0,
+      "knockback": 0.0,
+      "cooldown": 16,
+      "range": 20.6,
+      "projectile_speed": 36.0,
+      "pull_speed": 22.0,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 380,
+      "damage": 9.0,
+      "knockback": 0.0,
+      "cooldown": 15,
+      "range": 22.2,
+      "projectile_speed": 36.0,
+      "pull_speed": 23.3,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 460,
+      "damage": 10.0,
+      "knockback": 0.0,
+      "cooldown": 12,
+      "range": 23.9,
+      "projectile_speed": 36.0,
+      "pull_speed": 24.8,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 550,
+      "damage": 13.0,
+      "knockback": 0.0,
+      "cooldown": 10,
+      "range": 25.8,
+      "projectile_speed": 36.0,
+      "pull_speed": 26.4,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 650,
+      "damage": 17.5,
+      "knockback": 0.0,
+      "cooldown": 8,
+      "range": 27.8,
+      "projectile_speed": 36.0,
+      "pull_speed": 28.1,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    },
+    {
+      "cost": 760,
+      "damage": 27.5,
+      "knockback": 0.0,
+      "cooldown": 4,
+      "range": 30.0,
+      "projectile_speed": 36.0,
+      "pull_speed": 30.0,
+      "projectile_radius": 0.6,
+      "upward_pull_multiplier": 0.55,
+      "pull_duration": 1.1,
+      "latch_window": 0.1,
+      "follow_duration": 2.0
+    }
+  ],
+  "cast_time": 0.0,
+  "recovery_time": 0.28,
+  "cast_animation": "throw",
+  "movement_during_cast": 0.8,
+  "interrupt_on_knockback": true,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage"
+      ]
+    },
+    {
+      "id": "pull",
+      "name": "Скорость стягивания",
+      "fields": [
+        "pull_speed"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Дальность полёта",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "aim_3d": true,
+  "muzzle_height": 1.5,
+  "aim_at_release": true,
+  "cast_input": {
+    "aim": "direction_3d",
+    "activation": "confirm"
+  }
+}

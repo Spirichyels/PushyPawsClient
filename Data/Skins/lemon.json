@@ -1,0 +1,7 @@
+{
+  "id": "lemon",
+  "name": "Лимонный кот",
+  "color": "#f4e963",
+  "price": 350,
+  "scene": "res://Skins/Lemon/Lemon.tscn"
+}

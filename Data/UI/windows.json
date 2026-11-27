@@ -1,0 +1,58 @@
+{
+  "AbilityShop": {
+    "width": 1080,
+    "height": 0,
+    "min_width": 780,
+    "min_height": 360
+  },
+  "SkinMenu": {
+    "width": 1000,
+    "height": 0,
+    "min_width": 650,
+    "min_height": 360
+  },
+  "PlayerTable": {
+    "width": 1080,
+    "height": 0,
+    "min_width": 780,
+    "min_height": 360
+  },
+  "Room": {
+    "width": 1100,
+    "height": 0,
+    "min_width": 780,
+    "min_height": 280
+  },
+  "Intermission": {
+    "width": 800,
+    "height": 90,
+    "min_width": 400,
+    "min_height": 78
+  },
+  "DeathRecap": {
+    "width": 450,
+    "height": 0,
+    "min_width": 390,
+    "min_height": 260
+  },
+  "PlayerRoster": {
+    "width": 380,
+    "height": 0,
+    "min_width": 310,
+    "min_height": 48
+  },
+  "Spectator": {
+    "width": 900,
+    "height": 50,
+    "min_width": 650,
+    "min_height": 40
+  },
+  "ActionMenu": {
+    "width": 292,
+    "height": 208,
+    "min_width": 180,
+    "min_height": 144,
+    "max_width": 420,
+    "max_height": 320
+  }
+}

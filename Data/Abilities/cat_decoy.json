@@ -1,0 +1,156 @@
+{
+  "id": "cat_decoy",
+  "name": "Кот-двойник",
+  "kind": "cat_decoy",
+  "icon": "cat_decoy",
+  "color": "#f5bd65",
+  "description": "Перемешивает тебя с двойниками, случайно меняя твоё место. Они бегут к ближайшему врагу и повторяют твои анимации способностей. Двойники взрываются при сближении или попадании. Один призыв наносит каждому врагу урон и толчок один раз.",
+  "targeting": "self",
+  "cast_time": 0.38,
+  "recovery_time": 0.25,
+  "cast_animation": "gather",
+  "movement_during_cast": 0.92,
+  "levels": [
+    {
+      "cost": 100,
+      "duration": 5,
+      "cooldown": 28,
+      "knockback": 600,
+      "damage": 5.0,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 1
+    },
+    {
+      "cost": 140,
+      "duration": 6,
+      "cooldown": 26,
+      "knockback": 700,
+      "damage": 7.0,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 2
+    },
+    {
+      "cost": 190,
+      "duration": 7,
+      "cooldown": 24,
+      "knockback": 800,
+      "damage": 8.5,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 3
+    },
+    {
+      "cost": 250,
+      "duration": 8,
+      "cooldown": 22,
+      "knockback": 900,
+      "damage": 10.0,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 4
+    },
+    {
+      "cost": 310,
+      "duration": 9,
+      "cooldown": 20,
+      "knockback": 1050,
+      "damage": 12.0,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 5
+    },
+    {
+      "cost": 380,
+      "duration": 10,
+      "cooldown": 18,
+      "knockback": 1200,
+      "damage": 15.0,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 6
+    },
+    {
+      "cost": 460,
+      "duration": 12,
+      "cooldown": 16,
+      "knockback": 1350,
+      "damage": 17.5,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 7
+    },
+    {
+      "cost": 550,
+      "duration": 15,
+      "cooldown": 14,
+      "knockback": 1550,
+      "damage": 20.0,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 8
+    },
+    {
+      "cost": 650,
+      "duration": 18,
+      "cooldown": 12,
+      "knockback": 1800,
+      "damage": 25.0,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 9
+    },
+    {
+      "cost": 760,
+      "duration": 25,
+      "cooldown": 8,
+      "knockback": 2800,
+      "damage": 35.0,
+      "radius": 3,
+      "trigger_radius": 2.5,
+      "count": 10
+    }
+  ],
+  "upgrade_branches": [
+    {
+      "id": "duration",
+      "name": "Время жизни",
+      "fields": [
+        "duration"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    },
+    {
+      "id": "knockback",
+      "name": "Сила отбрасывания",
+      "fields": [
+        "knockback"
+      ]
+    },
+    {
+      "id": "damage",
+      "name": "Урон при столкновении",
+      "fields": [
+        "damage"
+      ]
+    },
+    {
+      "id": "count",
+      "name": "Количество двойников",
+      "fields": [
+        "count"
+      ]
+    }
+  ],
+  "cast_input": {
+    "aim": "self",
+    "activation": "press"
+  }
+}

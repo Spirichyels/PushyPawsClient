@@ -1,0 +1,165 @@
+{
+  "id": "chain_lightning",
+  "name": "Цепная молния",
+  "kind": "chain_lightning",
+  "icon": "chain_lightning",
+  "color": "#ffee73",
+  "description": "Выбери подсвеченного врага. Цепь возвращается к уже задетым противникам; каждый следующий удар слабее. Число ударов включает первый.",
+  "targeting": "unit",
+  "levels": [
+    {
+      "damage": 2.0,
+      "knockback": 0.0,
+      "cooldown": 24,
+      "range": 18.0,
+      "chain_range": 6.0,
+      "jumps": 1,
+      "falloff": 0.75,
+      "cost": 100,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 3.0,
+      "knockback": 0.0,
+      "cooldown": 22,
+      "range": 18.7,
+      "chain_range": 6.3,
+      "jumps": 2,
+      "falloff": 0.75,
+      "cost": 140,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 3.5,
+      "knockback": 0.0,
+      "cooldown": 20,
+      "range": 19.5,
+      "chain_range": 6.6,
+      "jumps": 3,
+      "falloff": 0.75,
+      "cost": 190,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 4.0,
+      "knockback": 0.0,
+      "cooldown": 18,
+      "range": 20.4,
+      "chain_range": 7.0,
+      "jumps": 4,
+      "falloff": 0.75,
+      "cost": 250,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 4.5,
+      "knockback": 0.0,
+      "cooldown": 16,
+      "range": 21.4,
+      "chain_range": 7.4,
+      "jumps": 6,
+      "falloff": 0.75,
+      "cost": 310,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 6.0,
+      "knockback": 0.0,
+      "cooldown": 14,
+      "range": 22.5,
+      "chain_range": 7.8,
+      "jumps": 7,
+      "falloff": 0.75,
+      "cost": 380,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 7.5,
+      "knockback": 0.0,
+      "cooldown": 12,
+      "range": 23.7,
+      "chain_range": 8.3,
+      "jumps": 8,
+      "falloff": 0.75,
+      "cost": 460,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 10.0,
+      "knockback": 0.0,
+      "cooldown": 8.64,
+      "range": 25.0,
+      "chain_range": 10,
+      "jumps": 10,
+      "falloff": 0.75,
+      "cost": 550,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 13.0,
+      "knockback": 0.0,
+      "cooldown": 8,
+      "range": 26.4,
+      "chain_range": 9.4,
+      "jumps": 12,
+      "falloff": 0.75,
+      "cost": 650,
+      "jump_interval": 0.16
+    },
+    {
+      "damage": 23.0,
+      "knockback": 0.0,
+      "cooldown": 6.0,
+      "range": 28.0,
+      "chain_range": 10.0,
+      "jumps": 14,
+      "falloff": 0.75,
+      "cost": 760,
+      "jump_interval": 0.16
+    }
+  ],
+  "cast_time": 0.65,
+  "recovery_time": 0.28,
+  "cast_animation": "gather",
+  "movement_during_cast": 0.65,
+  "interrupt_on_knockback": true,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage"
+      ]
+    },
+    {
+      "id": "chain",
+      "name": "Число ударов и переход",
+      "fields": [
+        "jumps",
+        "chain_range"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Дальность цели",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "aim_3d": true,
+  "cast_input": {
+    "aim": "unit",
+    "activation": "confirm"
+  }
+}

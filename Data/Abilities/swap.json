@@ -1,0 +1,131 @@
+{
+  "id": "swap",
+  "name": "Подмена",
+  "kind": "swap",
+  "icon": "swap",
+  "color": "#e5a7ff",
+  "description": "Меняет тебя местами с выбранным противником, ранит и ненадолго замедляет его.",
+  "targeting": "unit",
+  "cast_time": 0.43,
+  "recovery_time": 0.25,
+  "cast_animation": "gather",
+  "movement_during_cast": 0.88,
+  "levels": [
+    {
+      "cost": 100,
+      "range": 10,
+      "cooldown": 25,
+      "slow_percent": 15,
+      "slow_duration": 1,
+      "damage": 6
+    },
+    {
+      "cost": 140,
+      "range": 12,
+      "cooldown": 23,
+      "slow_percent": 18,
+      "slow_duration": 1,
+      "damage": 8
+    },
+    {
+      "cost": 190,
+      "range": 14,
+      "cooldown": 21,
+      "slow_percent": 21,
+      "slow_duration": 1,
+      "damage": 10
+    },
+    {
+      "cost": 250,
+      "range": 16,
+      "cooldown": 19,
+      "slow_percent": 25,
+      "slow_duration": 2,
+      "damage": 12
+    },
+    {
+      "cost": 310,
+      "range": 18,
+      "cooldown": 17,
+      "slow_percent": 30,
+      "slow_duration": 2,
+      "damage": 14
+    },
+    {
+      "cost": 380,
+      "range": 20,
+      "cooldown": 15,
+      "slow_percent": 35,
+      "slow_duration": 2,
+      "damage": 16
+    },
+    {
+      "cost": 460,
+      "range": 23,
+      "cooldown": 13,
+      "slow_percent": 40,
+      "slow_duration": 3,
+      "damage": 19
+    },
+    {
+      "cost": 550,
+      "range": 26,
+      "cooldown": 11,
+      "slow_percent": 47,
+      "slow_duration": 3,
+      "damage": 23
+    },
+    {
+      "cost": 650,
+      "range": 30,
+      "cooldown": 9,
+      "slow_percent": 55,
+      "slow_duration": 4,
+      "damage": 27
+    },
+    {
+      "cost": 760,
+      "range": 40,
+      "cooldown": 6,
+      "slow_percent": 70,
+      "slow_duration": 5,
+      "damage": 32
+    }
+  ],
+  "upgrade_branches": [
+    {
+      "id": "range",
+      "name": "Дальность",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    },
+    {
+      "id": "slow",
+      "name": "Замедление после обмена",
+      "fields": [
+        "slow_percent",
+        "slow_duration"
+      ]
+    },
+    {
+      "id": "damage",
+      "name": "Урон при Подмене",
+      "fields": [
+        "damage"
+      ]
+    }
+  ],
+  "cast_input": {
+    "aim": "unit",
+    "activation": "confirm"
+  },
+  "unit_targeting": true
+}

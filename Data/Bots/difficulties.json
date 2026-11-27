@@ -1,0 +1,38 @@
+{
+  "easy": {
+    "name": "Лёгкий",
+    "decision_interval": 0.5,
+    "speed": 0.58,
+    "aim_error": 2.5,
+    "prediction": 0.15,
+    "dodge": false,
+    "smart": false
+  },
+  "normal": {
+    "name": "Обычный",
+    "decision_interval": 0.18,
+    "speed": 0.85,
+    "aim_error": 0.6,
+    "prediction": 0.65,
+    "dodge": true,
+    "smart": false
+  },
+  "hard": {
+    "name": "Сложный",
+    "decision_interval": 0.13,
+    "speed": 0.94,
+    "aim_error": 0.35,
+    "prediction": 0.8,
+    "dodge": true,
+    "smart": true
+  },
+  "nightmare": {
+    "name": "Кошмар",
+    "decision_interval": 0.065,
+    "speed": 1.0,
+    "aim_error": 0.0,
+    "prediction": 1.0,
+    "dodge": true,
+    "smart": true
+  }
+}

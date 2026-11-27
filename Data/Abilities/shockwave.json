@@ -1,0 +1,153 @@
+{
+  "id": "shockwave",
+  "name": "Ударная волна",
+  "kind": "shockwave",
+  "icon": "shockwave",
+  "color": "#8affc7",
+  "description": "Широкая волна летит прямо по направлению взгляда, включая вверх и вниз. Задевает каждого врага один раз и разбивает треснувшие стены.",
+  "targeting": "direction",
+  "levels": [
+    {
+      "damage": 3.0,
+      "knockback": 400,
+      "cooldown": 14.0,
+      "range": 16.0,
+      "width": 1,
+      "projectile_speed": 18.0,
+      "cost": 90
+    },
+    {
+      "damage": 6.0,
+      "knockback": 500,
+      "cooldown": 13.84,
+      "range": 16.7,
+      "width": 2,
+      "projectile_speed": 18.0,
+      "cost": 140
+    },
+    {
+      "damage": 9.0,
+      "knockback": 600,
+      "cooldown": 13.53,
+      "range": 17.5,
+      "width": 3,
+      "projectile_speed": 18.0,
+      "cost": 190
+    },
+    {
+      "damage": 11.0,
+      "knockback": 700,
+      "cooldown": 13.07,
+      "range": 18.4,
+      "width": 4,
+      "projectile_speed": 18.0,
+      "cost": 250
+    },
+    {
+      "damage": 13.0,
+      "knockback": 800,
+      "cooldown": 12.44,
+      "range": 19.4,
+      "width": 4.5,
+      "projectile_speed": 18.0,
+      "cost": 310
+    },
+    {
+      "damage": 15.0,
+      "knockback": 900,
+      "cooldown": 11.67,
+      "range": 20.5,
+      "width": 6,
+      "projectile_speed": 18.0,
+      "cost": 380
+    },
+    {
+      "damage": 16.5,
+      "knockback": 1000,
+      "cooldown": 10.73,
+      "range": 21.7,
+      "width": 8,
+      "projectile_speed": 18.0,
+      "cost": 460
+    },
+    {
+      "damage": 18.5,
+      "knockback": 1250,
+      "cooldown": 9.64,
+      "range": 23.0,
+      "width": 10,
+      "projectile_speed": 18.0,
+      "cost": 550
+    },
+    {
+      "damage": 22.5,
+      "knockback": 1400,
+      "cooldown": 8.4,
+      "range": 24.4,
+      "width": 12,
+      "projectile_speed": 18.0,
+      "cost": 650
+    },
+    {
+      "damage": 32.5,
+      "knockback": 1800,
+      "cooldown": 7.0,
+      "range": 26.0,
+      "width": 20,
+      "projectile_speed": 18.0,
+      "cost": 760
+    }
+  ],
+  "cast_time": 0.7,
+  "recovery_time": 0.28,
+  "cast_animation": "shove",
+  "movement_during_cast": 0.7,
+  "interrupt_on_knockback": true,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage"
+      ]
+    },
+    {
+      "id": "knockback",
+      "name": "Толчок",
+      "fields": [
+        "knockback"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Дальность применения",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "width",
+      "name": "Ширина волны",
+      "fields": [
+        "width"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "aim_at_release": true,
+  "aim_3d": true,
+  "muzzle_height": 1.5,
+  "cast_input": {
+    "aim": "direction_3d",
+    "activation": "confirm"
+  }
+}

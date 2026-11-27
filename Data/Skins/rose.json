@@ -1,0 +1,7 @@
+{
+  "id": "rose",
+  "name": "Розовый кот",
+  "color": "#ff83bf",
+  "price": 400,
+  "scene": "res://Skins/Rose/Rose.tscn"
+}

@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Effects/Meteor/meteor_visual.gd" id="script"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vle5y"]
+shading_mode = 0
+albedo_color = Color(0.92941177, 0.1882353, 0.105882354, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_6a1vk"]
+radius = 1.15
+height = 2.3
+radial_segments = 20
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2psjy"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(1, 0.4, 0.03, 0.8)
+
+[sub_resource type="SphereMesh" id="SphereMesh_pmftv"]
+radius = 0.7
+height = 1.4
+radial_segments = 20
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m11ms"]
+shading_mode = 0
+albedo_color = Color(1, 0.36078432, 0.14509805, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_mml34"]
+inner_radius = 3.955
+outer_radius = 4.045
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bpefj"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(1, 0.27, 0.02, 0.4)
+
+[sub_resource type="SphereMesh" id="SphereMesh_7go52"]
+radius = 1.0
+height = 2.0
+radial_segments = 20
+rings = 10
+
+[node name="Meteor" type="Node3D"]
+script = ExtResource("script")
+
+[node name="Rock" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_vle5y")
+mesh = SubResource("SphereMesh_6a1vk")
+
+[node name="Tail" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.8, 0, 0, 0, 4, 0, 0, 0, 0.8, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_2psjy")
+mesh = SubResource("SphereMesh_pmftv")
+
+[node name="Ring" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_m11ms")
+mesh = SubResource("TorusMesh_mml34")
+
+[node name="Blast" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_bpefj")
+mesh = SubResource("SphereMesh_7go52")

@@ -1,0 +1,18 @@
+{
+  "id": "GrassLava",
+  "name": "GrassLava",
+  "kind": "grass_lava",
+  "grass_radius": 45,
+  "outer_radius": 70,
+  "surface_y": 10.5,
+  "spawn_radius": 9,
+  "description": "Зелёный остров и широкое лавовое кольцо.",
+  "scene": "res://Maps/GrassLava/GrassLava.tscn",
+  "minimum_radius": 15,
+  "ring_width": 10,
+  "sectors": 12,
+  "shrink_interval": 7.5,
+  "warning_duration": 3,
+  "sectors_per_step": 3,
+  "lava_settings": "res://Data/Hazards/lava.json"
+}

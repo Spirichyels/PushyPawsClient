@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Effects/Hook/hook_visual.gd" id="script"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c6n6g"]
+shading_mode = 0
+albedo_color = Color(1, 0.83137256, 0.4745098, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_mtpma"]
+radius = 0.45
+height = 0.9
+radial_segments = 20
+rings = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kk6er"]
+shading_mode = 0
+albedo_color = Color(0.7764706, 0.69803923, 0.54509807, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0pxjf"]
+top_radius = 0.035
+bottom_radius = 0.035
+height = 1.0
+
+[node name="Hook" type="Node3D"]
+script = ExtResource("script")
+
+[node name="Tip" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_c6n6g")
+mesh = SubResource("SphereMesh_mtpma")
+
+[node name="Chain" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_kk6er")
+mesh = SubResource("CylinderMesh_0pxjf")

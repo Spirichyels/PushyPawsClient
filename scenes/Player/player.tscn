@@ -1,21 +1,23 @@
-[gd_scene load_steps=3 format=3 uid="uid://b8sabj32c07sd"]
+[gd_scene load_steps=4 format=3 uid="uid://b8sabj32c07sd"]
 
 [ext_resource type="Script" uid="uid://b7t3dy3qay3r5" path="res://scenes/Player/player.gd" id="1_h00vy"]
+[ext_resource type="PackedScene" path="res://blender/player_model.tscn" id="2_model"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h00vy"]
-radius = 0.46240234
-height = 1.5914612
+[sub_resource type="CapsuleShape3D" id="TargetCapsule"]
+radius = 0.4624
+height = 1.5915
 
 [node name="Player" type="Node3D"]
 script = ExtResource("1_h00vy")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7958832, 0)
-shape = SubResource("CapsuleShape3D_h00vy")
+[node name="Model" parent="." instance=ExtResource("2_model")]
 
 [node name="Camera3D" type="Camera3D" parent="."]
 
-[node name="IdLabel" type="Label3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.945093, 0)
-text = "NO ID"
-font_size = 72
+[node name="TargetBody" type="StaticBody3D" parent="."]
+collision_layer = 2
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TargetBody"]
+position = Vector3(0, 0.79575, 0)
+shape = SubResource("TargetCapsule")

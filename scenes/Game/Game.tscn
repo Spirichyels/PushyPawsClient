@@ -1,0 +1,53 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/Light/light.tscn" id="1_7n274"]
+[ext_resource type="PackedScene" path="res://Maps/ArenaMap.tscn" id="map_loader"]
+
+[ext_resource type="PackedScene" path="res://ui/Abilities/AbilityHUD.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://ui/match_hud.tscn" id="match"]
+[ext_resource type="PackedScene" path="res://Shared/AbilityEffects.tscn" id="fx"]
+
+[ext_resource type="PackedScene" path="res://FirstPerson/CastPresentation.tscn" id="presentation"]
+[ext_resource type="PackedScene" path="res://FirstPerson/FirstPersonPaws.tscn" id="paws"]
+[ext_resource type="PackedScene" path="res://ui/Room/RoomMenu.tscn" id="room"]
+[ext_resource type="PackedScene" path="res://ui/Touch/TouchControls.tscn" id="touch"]
+[ext_resource type="PackedScene" path="res://Client/Steam/SteamRooms.tscn" id="steam"]
+[ext_resource type="PackedScene" path="res://Presentation/CombatPresentation.tscn" id="combat_presentation"]
+[ext_resource type="PackedScene" path="res://ui/MatchFlow/MatchFlow.tscn" id="flow"]
+[ext_resource type="PackedScene" path="res://ui/Spectator/Spectator.tscn" id="spectator"]
+[node name="Game" type="Node3D"]
+
+[node name="Light" parent="." instance=ExtResource("1_7n274")]
+
+[node name="DirectionalLight3D" parent="Light" index="0"]
+transform = Transform3D(0.6946584, 0.7193398, 9.983435e-09, -0.2636389, 0.25459313, 0.9304176, 0.6692864, -0.64632237, 0.3665012, 4, 46.990967, 0.741)
+
+[node name="ArenaMap" parent="." instance=ExtResource("map_loader")]
+
+[node name="OverviewCamera" type="Camera3D" parent="."]
+position = Vector3(0, 110, -120)
+rotation = Vector3(-0.66, 3.141593, 0)
+current = true
+near = 0.5
+
+[node name="AbilityHUD" parent="." instance=ExtResource("hud")]
+
+[node name="MatchHud" parent="." instance=ExtResource("match")]
+
+[node name="AbilityEffects" parent="." instance=ExtResource("fx")]
+
+
+[node name="CastPresentation" parent="." instance=ExtResource("presentation")]
+[node name="FirstPersonPaws" parent="." instance=ExtResource("paws")]
+
+[node name="RoomMenu" parent="." instance=ExtResource("room")]
+[node name="TouchControls" parent="." instance=ExtResource("touch")]
+[node name="SteamRooms" parent="." instance=ExtResource("steam")]
+
+[editable path="Light"]
+
+[node name="CombatPresentation" parent="." instance=ExtResource("combat_presentation")]
+
+[node name="MatchFlow" parent="." instance=ExtResource("flow")]
+
+[node name="Spectator" parent="." instance=ExtResource("spectator")]

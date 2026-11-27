@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_otawi"]
+shading_mode = 0
+albedo_color = Color(0.47058824, 0.95686275, 0.6862745, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_8dkxu"]
+inner_radius = 0.955
+outer_radius = 1.045
+
+[node name="TargetRing" type="MeshInstance3D" unique_id=786986051]
+material_override = SubResource("StandardMaterial3D_otawi")
+mesh = SubResource("TorusMesh_8dkxu")

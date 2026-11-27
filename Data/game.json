@@ -1,0 +1,60 @@
+{
+  "default_map": "GrassLava",
+  "ability_files": [
+    "shove",
+    "meteor",
+    "blink",
+    "shield",
+    "hook",
+    "fireball",
+    "frost_nova",
+    "chain_lightning",
+    "gravity_well",
+    "shockwave",
+    "dash",
+    "regeneration",
+    "mine",
+    "ice_lane",
+    "swap",
+    "reflect_shield",
+    "cat_decoy"
+  ],
+  "slot_keys": [
+    "LMB",
+    "Q",
+    "E",
+    "R",
+    "F",
+    "C"
+  ],
+  "economy": {
+    "starting_gold": 1000,
+    "kill_gold": 0,
+    "round_gold": 2400,
+    "kill_credit_seconds": 10
+  },
+  "knockback": {
+    "units_per_meter": 100,
+    "duration": 0.5,
+    "lift": 2.8,
+    "vulnerability": {
+      "per_hit": 0.2,
+      "max_multiplier": 3.0
+    },
+    "upward_direction_factor": 0.65
+  },
+  "bots": {
+    "default_difficulty": "normal",
+    "profiles_file": "res://Data/Bots/difficulties.json",
+    "decision_interval": 0.18,
+    "speed_scale": 0.85
+  },
+  "disabled_abilities": [
+    "life_drain",
+    "boomerang"
+  ],
+  "casting": {
+    "cancel_recovery": 0.2,
+    "interrupt_recovery": 0.3
+  }
+}

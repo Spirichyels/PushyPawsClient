@@ -1,0 +1,18 @@
+{
+  "currency_name": "Кристаллы",
+  "starting_balance": 100000,
+  "default_skin": "classic",
+  "skin_files": [
+    "classic",
+    "ginger",
+    "ice",
+    "snow",
+    "night",
+    "violet",
+    "mint",
+    "rose",
+    "lemon",
+    "scarlet",
+    "ocean"
+  ]
+}

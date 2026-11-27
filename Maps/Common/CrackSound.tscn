@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="AudioStream" path="res://Maps/Common/crack.wav" id="1"]
+[node name="CrackSound" type="AudioStreamPlayer3D"]
+stream = ExtResource("1")
+autoplay = true
+volume_db = -7.0
+max_distance = 35.0
+unit_size = 8.0
+[connection signal="finished" from="." to="." method="queue_free"]

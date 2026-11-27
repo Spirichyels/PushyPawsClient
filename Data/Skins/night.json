@@ -1,0 +1,7 @@
+{
+  "id": "night",
+  "name": "Ночной кот",
+  "color": "#343954",
+  "price": 450,
+  "scene": "res://Skins/Night/Night.tscn"
+}

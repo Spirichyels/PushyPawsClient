@@ -1,0 +1,7 @@
+{
+  "id": "violet",
+  "name": "Фиолетовый кот",
+  "color": "#ad6dff",
+  "price": 400,
+  "scene": "res://Skins/Violet/Violet.tscn"
+}

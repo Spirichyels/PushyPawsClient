@@ -1,0 +1,59 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://ui/Scoreboard/player_table.gd" id="1"]
+[sub_resource type="StyleBoxFlat" id="panel"]
+bg_color = Color(0.035,0.065,0.1,0.98)
+content_margin_left = 18.0
+content_margin_right = 18.0
+content_margin_top = 15.0
+content_margin_bottom = 15.0
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+border_color = Color(0.3,0.48,0.6,1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_left = 8
+corner_radius_bottom_right = 8
+[node name="PlayerTable" type="PanelContainer"]
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -520.0
+offset_right = 520.0
+offset_top = -310.0
+offset_bottom = 310.0
+script = ExtResource("1")
+theme_override_styles/panel = SubResource("panel")
+visible = false
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 12
+[node name="Header" type="HBoxContainer" parent="Content"]
+layout_mode = 2
+[node name="Title" type="Label" parent="Content/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "ИГРОКИ"
+[node name="Close" type="Button" parent="Content/Header"]
+layout_mode = 2
+focus_mode = 0
+text = "Закрыть [Tab / Esc]"
+[node name="Hint" type="Label" parent="Content"]
+layout_mode = 2
+autowrap_mode = 3
+text = "Золото, кристаллы и уровни всех игроков. Наведи на иконку: название, параметры и распределение улучшений."
+theme_override_font_sizes/font_size = 14
+[node name="Empty" type="Label" parent="Content"]
+layout_mode = 2
+text = "Игроков пока нет. Подключение к серверу…"
+[node name="Scroll" type="ScrollContainer" parent="Content"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+[node name="Rows" type="VBoxContainer" parent="Content/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10

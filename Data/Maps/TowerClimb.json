@@ -1,0 +1,220 @@
+{
+  "id": "TowerClimb",
+  "name": "Twin Towers",
+  "kind": "tower",
+  "scene": "res://Maps/TowerClimb/TowerClimb.tscn",
+  "surface_y": 10.5,
+  "outer_radius": 64,
+  "spawn_radius": 8,
+  "safe_void": true,
+  "height": 30,
+  "goal": [
+    37,
+    40.5,
+    8
+  ],
+  "stages": [
+    {
+      "id": "EntryStairs",
+      "kind": "stairs",
+      "from": [
+        -16,
+        10.5,
+        -14
+      ],
+      "to": [
+        -16,
+        16.5,
+        0
+      ],
+      "width": 3.8,
+      "label": "Лестница",
+      "color": "#697d9c"
+    },
+    {
+      "id": "FirstJumps",
+      "kind": "parkour",
+      "from": [
+        -16,
+        16.5,
+        0
+      ],
+      "to": [
+        -4,
+        19.5,
+        12
+      ],
+      "width": 2.0,
+      "label": "Каменные островки",
+      "color": "#7aaf9e",
+      "jumps": 5
+    },
+    {
+      "id": "KnifeBridge",
+      "kind": "bridge",
+      "from": [
+        -4,
+        19.5,
+        12
+      ],
+      "to": [
+        8,
+        19.5,
+        12
+      ],
+      "width": 1.7,
+      "label": "Узкий мост",
+      "color": "#d3ad72"
+    },
+    {
+      "id": "GardenRamp",
+      "kind": "ramp",
+      "from": [
+        8,
+        19.5,
+        12
+      ],
+      "to": [
+        8,
+        26.5,
+        -2
+      ],
+      "width": 4,
+      "label": "Спокойный подъём",
+      "color": "#6f9c85"
+    },
+    {
+      "id": "RoofWalk",
+      "kind": "bridge",
+      "from": [
+        8,
+        26.5,
+        -2
+      ],
+      "to": [
+        -4,
+        26.5,
+        -2
+      ],
+      "width": 3.2,
+      "label": "Крыша первой башни",
+      "color": "#86a2b3"
+    },
+    {
+      "id": "RoofTurn",
+      "kind": "bridge",
+      "from": [
+        -4,
+        26.5,
+        -2
+      ],
+      "to": [
+        1,
+        26.5,
+        6
+      ],
+      "width": 3.2,
+      "label": "Поворот к переходу",
+      "color": "#86a2b3"
+    },
+    {
+      "id": "TowerTransfer",
+      "kind": "bridge",
+      "from": [
+        1,
+        26.5,
+        6
+      ],
+      "to": [
+        25,
+        28.5,
+        6
+      ],
+      "width": 1.7,
+      "label": "Переход во вторую башню",
+      "color": "#b18aab"
+    },
+    {
+      "id": "SecondStairs",
+      "kind": "stairs",
+      "from": [
+        25,
+        28.5,
+        6
+      ],
+      "to": [
+        27,
+        33.5,
+        18
+      ],
+      "width": 3,
+      "label": "Вторая башня: лестница",
+      "color": "#a48bb5"
+    },
+    {
+      "id": "LastJumps",
+      "kind": "parkour",
+      "from": [
+        27,
+        33.5,
+        18
+      ],
+      "to": [
+        37,
+        36.5,
+        18
+      ],
+      "width": 1.8,
+      "label": "Последние прыжки",
+      "color": "#d5a67c",
+      "jumps": 4
+    },
+    {
+      "id": "FlagApproach",
+      "kind": "ramp",
+      "from": [
+        37,
+        36.5,
+        18
+      ],
+      "to": [
+        37,
+        40.5,
+        11
+      ],
+      "width": 3.2,
+      "label": "Подъём к флагу",
+      "color": "#cbb468"
+    },
+    {
+      "id": "FlagDeck",
+      "kind": "bridge",
+      "from": [
+        37,
+        40.5,
+        11
+      ],
+      "to": [
+        37,
+        40.5,
+        8
+      ],
+      "width": 3.2,
+      "label": "Флаг",
+      "color": "#cbb468"
+    }
+  ],
+  "entry_spawn_distance": 18,
+  "goal_radius": 1.7,
+  "module_variants": {
+    "closed": 0,
+    "stairs": 0,
+    "parkour": 0,
+    "bridge": 0,
+    "moving": 0,
+    "open": 0,
+    "flag": 0
+  },
+  "route_version": 2,
+  "route_seed": 54703
+}

@@ -1,0 +1,100 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/Shop/ability_shop.gd" id="script"]
+
+[ext_resource type="PackedScene" path="res://ui/Loadout/LoadoutPanel.tscn" id="loadout"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_swkuc"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0627451, 0.10980392, 0.16078432, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4, 0.52156866, 0.6, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+
+[node name="AbilityShop" type="PanelContainer"]
+script = ExtResource("script")
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -520.0
+offset_top = -315.0
+offset_right = 520.0
+offset_bottom = 285.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_swkuc")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 18
+
+[node name="Content" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="Margin/Content"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Margin/Content/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0.03529412, 0.0627451, 0.09803922, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 24
+text = "СПОСОБНОСТИ"
+
+[node name="Gold" type="Label" parent="Margin/Content/Header"]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.03529412, 0.0627451, 0.09803922, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+text = "300 G"
+
+[node name="Close" type="Button" parent="Margin/Content/Header"]
+layout_mode = 2
+text = "Закрыть [B / Esc]"
+
+[node name="Instructions" type="Label" parent="Margin/Content"]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.03529412, 0.0627451, 0.09803922, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "Изучай любые способности. На активной панели: толчок и пять выбранных способностей."
+
+[node name="EconomyHint" type="Label" parent="Margin/Content"]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.03529412, 0.0627451, 0.09803922, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "Каждому +2400 G за раунд. За убийства бонуса нет. Доход у всех одинаковый."
+
+[node name="LoadoutPanel" parent="Margin/Content" instance=ExtResource("loadout")]
+layout_mode = 2
+
+[node name="Filter" type="CheckButton" parent="Margin/Content"]
+layout_mode = 2
+focus_mode = 0
+text = "Только изученные способности (включая запас)"
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/Content"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Cards" type="VBoxContainer" parent="Margin/Content/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12

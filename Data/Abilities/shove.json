@@ -1,0 +1,145 @@
+{
+  "id": "shove",
+  "name": "Толчок",
+  "kind": "shove",
+  "icon": "shove",
+  "color": "#9edcff",
+  "description": "Широкий удар двумя лапами перед собой. Легко попасть, но отбрасывает слабее остальных толкающих атак. Перезарядку можно прокачивать отдельной веткой.",
+  "targeting": "forward",
+  "levels": [
+    {
+      "cost": 0,
+      "damage": 5.0,
+      "knockback": 300,
+      "cooldown": 18,
+      "range": 3.0,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 140,
+      "damage": 7.5,
+      "knockback": 400,
+      "cooldown": 16,
+      "range": 3.1,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 220,
+      "damage": 10.0,
+      "knockback": 500,
+      "cooldown": 14,
+      "range": 3.2,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 320,
+      "damage": 12.5,
+      "knockback": 600,
+      "cooldown": 12,
+      "range": 3.3,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 360,
+      "damage": 15.0,
+      "knockback": 700,
+      "cooldown": 8,
+      "range": 3.5,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 400,
+      "damage": 20.0,
+      "knockback": 800,
+      "cooldown": 7,
+      "range": 3.7,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 460,
+      "damage": 25.0,
+      "knockback": 900,
+      "cooldown": 6,
+      "range": 3.9,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 550,
+      "damage": 35.0,
+      "knockback": 1000,
+      "cooldown": 5,
+      "range": 4.1,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 650,
+      "damage": 50.0,
+      "knockback": 1200,
+      "cooldown": 4,
+      "range": 4.3,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    },
+    {
+      "cost": 760,
+      "damage": 70.0,
+      "knockback": 1800,
+      "cooldown": 2,
+      "range": 4.5,
+      "arc_degrees": 140,
+      "height_tolerance": 1.2
+    }
+  ],
+  "cast_time": 0.35,
+  "recovery_time": 0.28,
+  "cast_animation": "shove",
+  "movement_during_cast": 1.0,
+  "interrupt_on_knockback": false,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage"
+      ]
+    },
+    {
+      "id": "knockback",
+      "name": "Толчок",
+      "fields": [
+        "knockback"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Досягаемость удара",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "aim_3d": true,
+  "aim_at_release": true,
+  "cast_input": {
+    "aim": "direction_3d",
+    "activation": "press"
+  }
+}

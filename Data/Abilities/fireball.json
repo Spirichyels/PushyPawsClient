@@ -1,0 +1,185 @@
+{
+  "id": "fireball",
+  "name": "Огненный шар",
+  "kind": "fireball",
+  "icon": "fireball",
+  "color": "#ff7735",
+  "description": "Летит прямо из уровня прицела в направлении взгляда в конце каста. При столкновении взрывается, ранит и отбрасывает врагов, затем поджигает. На владельца не действует.",
+  "targeting": "direction",
+  "levels": [
+    {
+      "damage": 2.0,
+      "knockback": 560,
+      "cooldown": 10.4,
+      "range": 24.0,
+      "radius": 2.0,
+      "projectile_speed": 28,
+      "burn_duration": 2.0,
+      "burn_damage": 0.5,
+      "burn_interval": 1,
+      "cost": 80
+    },
+    {
+      "damage": 4.0,
+      "knockback": 596,
+      "cooldown": 10.3,
+      "range": 24.58,
+      "radius": 2.13,
+      "projectile_speed": 28,
+      "burn_duration": 2.07,
+      "burn_damage": 0.555,
+      "burn_interval": 1,
+      "cost": 140
+    },
+    {
+      "damage": 5.5,
+      "knockback": 669,
+      "cooldown": 10.11,
+      "range": 25.73,
+      "radius": 2.4,
+      "projectile_speed": 28,
+      "burn_duration": 2.2,
+      "burn_damage": 0.665,
+      "burn_interval": 1,
+      "cost": 190
+    },
+    {
+      "damage": 7.0,
+      "knockback": 779,
+      "cooldown": 9.81,
+      "range": 27.47,
+      "radius": 2.8,
+      "projectile_speed": 28,
+      "burn_duration": 2.4,
+      "burn_damage": 0.835,
+      "burn_interval": 1,
+      "cost": 250
+    },
+    {
+      "damage": 8.0,
+      "knockback": 924,
+      "cooldown": 9.42,
+      "range": 29.78,
+      "radius": 3.33,
+      "projectile_speed": 28,
+      "burn_duration": 2.67,
+      "burn_damage": 1.055,
+      "burn_interval": 1,
+      "cost": 310
+    },
+    {
+      "damage": 10.5,
+      "knockback": 1107,
+      "cooldown": 8.93,
+      "range": 32.67,
+      "radius": 4.0,
+      "projectile_speed": 28,
+      "burn_duration": 3.0,
+      "burn_damage": 1.335,
+      "burn_interval": 1,
+      "cost": 380
+    },
+    {
+      "damage": 12.0,
+      "knockback": 1325,
+      "cooldown": 8.35,
+      "range": 36.13,
+      "radius": 4.8,
+      "projectile_speed": 28,
+      "burn_duration": 3.4,
+      "burn_damage": 1.665,
+      "burn_interval": 1,
+      "cost": 460
+    },
+    {
+      "damage": 15.0,
+      "knockback": 1580,
+      "cooldown": 7.66,
+      "range": 40.18,
+      "radius": 5.73,
+      "projectile_speed": 28,
+      "burn_duration": 3.87,
+      "burn_damage": 2.055,
+      "burn_interval": 1,
+      "cost": 550
+    },
+    {
+      "damage": 17.5,
+      "knockback": 1872,
+      "cooldown": 6.88,
+      "range": 44.8,
+      "radius": 6.8,
+      "projectile_speed": 28,
+      "burn_duration": 4.4,
+      "burn_damage": 2.5,
+      "burn_interval": 1,
+      "cost": 650
+    },
+    {
+      "damage": 30.0,
+      "knockback": 2200,
+      "cooldown": 6.0,
+      "range": 50.0,
+      "radius": 8.0,
+      "projectile_speed": 28,
+      "burn_duration": 5.0,
+      "burn_damage": 3.0,
+      "burn_interval": 1,
+      "cost": 760
+    }
+  ],
+  "cast_time": 0.6,
+  "recovery_time": 0.28,
+  "cast_animation": "throw",
+  "movement_during_cast": 0.8,
+  "interrupt_on_knockback": true,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage",
+        "burn_damage",
+        "burn_duration"
+      ]
+    },
+    {
+      "id": "knockback",
+      "name": "Толчок",
+      "fields": [
+        "knockback"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Дальность применения",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "area",
+      "name": "Радиус области",
+      "fields": [
+        "radius"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "aim_3d": true,
+  "muzzle_height": 1.5,
+  "aim_at_release": true,
+  "cast_input": {
+    "aim": "direction_3d",
+    "activation": "confirm"
+  }
+}

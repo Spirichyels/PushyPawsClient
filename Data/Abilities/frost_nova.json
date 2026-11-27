@@ -1,0 +1,153 @@
+{
+  "id": "frost_nova",
+  "name": "Ледяная волна",
+  "kind": "frost_nova",
+  "icon": "frost_nova",
+  "color": "#82ecff",
+  "description": "Горизонтальное ледяное кольцо расходится от игрока на 360°. Ранит, отталкивает наружу и замедляет врагов вокруг, повреждает ломаемые поверхности. Без прицеливания и подтверждения; наклон камеры не влияет.",
+  "targeting": "self",
+  "levels": [
+    {
+      "damage": 5.0,
+      "knockback": 400,
+      "cooldown": 18.0,
+      "radius": 3,
+      "duration": 1.0,
+      "slow_factor": 0.55,
+      "cost": 90
+    },
+    {
+      "damage": 7.0,
+      "knockback": 800,
+      "cooldown": 17.8,
+      "radius": 4,
+      "duration": 1.5,
+      "slow_factor": 0.55,
+      "cost": 140
+    },
+    {
+      "damage": 8.0,
+      "knockback": 900,
+      "cooldown": 17.4,
+      "radius": 5,
+      "duration": 2.0,
+      "slow_factor": 0.55,
+      "cost": 190
+    },
+    {
+      "damage": 9.5,
+      "knockback": 1000,
+      "cooldown": 16.8,
+      "radius": 6,
+      "duration": 3.0,
+      "slow_factor": 0.55,
+      "cost": 250
+    },
+    {
+      "damage": 12.0,
+      "knockback": 1200,
+      "cooldown": 16.0,
+      "radius": 7,
+      "duration": 3.5,
+      "slow_factor": 0.55,
+      "cost": 310
+    },
+    {
+      "damage": 15.0,
+      "knockback": 1300,
+      "cooldown": 15.0,
+      "radius": 8,
+      "duration": 4,
+      "slow_factor": 0.55,
+      "cost": 380
+    },
+    {
+      "damage": 17.5,
+      "knockback": 1400,
+      "cooldown": 13.8,
+      "radius": 9,
+      "duration": 5,
+      "slow_factor": 0.55,
+      "cost": 460
+    },
+    {
+      "damage": 18.0,
+      "knockback": 1500,
+      "cooldown": 12.4,
+      "radius": 10,
+      "duration": 6,
+      "slow_factor": 0.55,
+      "cost": 550
+    },
+    {
+      "damage": 23.0,
+      "knockback": 1600,
+      "cooldown": 10.8,
+      "radius": 11,
+      "duration": 7,
+      "slow_factor": 0.55,
+      "cost": 650
+    },
+    {
+      "damage": 35.0,
+      "knockback": 1900,
+      "cooldown": 9.0,
+      "radius": 15,
+      "duration": 8,
+      "slow_factor": 0.55,
+      "cost": 760
+    }
+  ],
+  "cast_time": 0.45,
+  "recovery_time": 0.28,
+  "cast_animation": "gather",
+  "movement_during_cast": 0.9,
+  "interrupt_on_knockback": true,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage"
+      ]
+    },
+    {
+      "id": "knockback",
+      "name": "Толчок",
+      "fields": [
+        "knockback"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Радиус области",
+      "fields": [
+        "radius"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    },
+    {
+      "id": "duration",
+      "name": "Длительность замедления",
+      "fields": [
+        "duration"
+      ]
+    }
+  ],
+  "aim_3d": false,
+  "aim_at_release": false,
+  "muzzle_height": 0.8,
+  "cast_input": {
+    "aim": "self_area",
+    "activation": "press"
+  }
+}

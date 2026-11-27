@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "stuck_seconds": 2.5,
+  "check_interval": 0.25,
+  "maximum_distance": 2.0,
+  "cooldown": 4.0
+}

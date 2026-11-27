@@ -1,0 +1,193 @@
+{
+  "id": "meteor",
+  "name": "Метеор",
+  "kind": "meteor",
+  "icon": "meteor",
+  "color": "#ff754b",
+  "description": "Метеор падает строго сверху в выбранную точку, в том числе на стене. Ломает хрупкие поверхности, ранит, толкает и поджигает, включая заклинателя. Работает в узких местах без проверки размера модели.",
+  "targeting": "area",
+  "levels": [
+    {
+      "cost": 120,
+      "damage": 5.0,
+      "knockback": 750,
+      "cooldown": 22.0,
+      "range": 10,
+      "radius": 3,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 3,
+      "burn_damage": 0.5,
+      "burn_interval": 1
+    },
+    {
+      "cost": 180,
+      "damage": 7.5,
+      "knockback": 900,
+      "cooldown": 21.73,
+      "range": 15,
+      "radius": 5,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 4,
+      "burn_damage": 0.5,
+      "burn_interval": 1
+    },
+    {
+      "cost": 280,
+      "damage": 10.0,
+      "knockback": 1100,
+      "cooldown": 21.2,
+      "range": 20,
+      "radius": 6,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 4,
+      "burn_damage": 1.0,
+      "burn_interval": 1
+    },
+    {
+      "cost": 320,
+      "damage": 11.0,
+      "knockback": 1200,
+      "cooldown": 20.4,
+      "range": 25,
+      "radius": 7,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 4,
+      "burn_damage": 1.5,
+      "burn_interval": 1
+    },
+    {
+      "cost": 360,
+      "damage": 12.5,
+      "knockback": 1400,
+      "cooldown": 19.33,
+      "range": 30,
+      "radius": 8,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 5,
+      "burn_damage": 1.5,
+      "burn_interval": 1
+    },
+    {
+      "cost": 400,
+      "damage": 17.5,
+      "knockback": 1650,
+      "cooldown": 18.0,
+      "range": 40,
+      "radius": 9,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 5,
+      "burn_damage": 2.0,
+      "burn_interval": 1
+    },
+    {
+      "cost": 460,
+      "damage": 18.0,
+      "knockback": 1800,
+      "cooldown": 16.4,
+      "range": 60,
+      "radius": 11,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 6,
+      "burn_damage": 2.0,
+      "burn_interval": 1
+    },
+    {
+      "cost": 550,
+      "damage": 20.0,
+      "knockback": 2100,
+      "cooldown": 14.53,
+      "range": 70,
+      "radius": 13,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 7,
+      "burn_damage": 2.0,
+      "burn_interval": 1
+    },
+    {
+      "cost": 650,
+      "damage": 20.0,
+      "knockback": 2500,
+      "cooldown": 12.4,
+      "range": 80,
+      "radius": 15,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 7,
+      "burn_damage": 2.5,
+      "burn_interval": 1
+    },
+    {
+      "cost": 760,
+      "damage": 35.0,
+      "knockback": 3000,
+      "cooldown": 10.0,
+      "range": 90,
+      "radius": 20,
+      "fall_time": 1.05,
+      "edge_damage": 0.35,
+      "burn_duration": 8,
+      "burn_damage": 5.0,
+      "burn_interval": 1
+    }
+  ],
+  "cast_time": 1.0,
+  "recovery_time": 0.28,
+  "cast_animation": "gather",
+  "movement_during_cast": 0.5,
+  "interrupt_on_knockback": true,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage",
+        "burn_damage",
+        "burn_duration"
+      ]
+    },
+    {
+      "id": "knockback",
+      "name": "Толчок",
+      "fields": [
+        "knockback"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Дальность применения",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "area",
+      "name": "Радиус области",
+      "fields": [
+        "radius"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "cast_input": {
+    "aim": "surface",
+    "activation": "confirm"
+  },
+  "trajectory": "vertical_drop"
+}

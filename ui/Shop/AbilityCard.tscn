@@ -1,0 +1,103 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://ui/Shop/upgrade_button.gd" id="tooltip"]
+
+[ext_resource type="Script" path="res://ui/Shop/ability_card.gd" id="script"]
+
+[ext_resource type="Texture2D" path="res://Art/Abilities/meteor.png" id="1_k5omw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x8v6h"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.09411765, 0.17254902, 0.22745098, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.5, 0.22941177, 0.14705883, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="AbilityCard" type="PanelContainer"]
+script = ExtResource("script")
+theme_override_styles/panel = SubResource("StyleBoxFlat_x8v6h")
+
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Header" type="HBoxContainer" parent="Content"]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Content/Header"]
+modulate = Color(1, 0.45882353, 0.29411766, 1)
+custom_minimum_size = Vector2(38, 38)
+layout_mode = 2
+texture = ExtResource("1_k5omw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="Content/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0.03529412, 0.0627451, 0.09803922, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 19
+text = "Метеор   ·   ур. 1/10"
+
+[node name="Purchase" type="Button" parent="Content/Header"]
+script = ExtResource("tooltip")
+layout_mode = 2
+focus_mode = 0
+text = "Изучить · 120 G"
+
+[node name="Description" type="Label" parent="Content"]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.03529412, 0.0627451, 0.09803922, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "Выбери область и подтверди ЛКМ. Метеор ранит и отталкивает ВСЕХ, включая тебя. Урон сильнее у центра; затем цель горит."
+autowrap_mode = 3
+
+[node name="Stats" type="Label" parent="Content"]
+autowrap_mode = 3
+modulate = Color(0.7254902, 0.8039216, 0.8666667, 1)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.03529412, 0.0627451, 0.09803922, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "Урон: 9 · Базовый толчок: 1000 (≈ 10 м × уязвимость цели) · КД: 22 с · Дальность: 22 м · Радиус: 4 м
+Горение: 0.38 HP / 1 с в течение 3 с"
+
+[node name="NextStats" type="Label" parent="Content"]
+autowrap_mode = 3
+modulate = Color(0.654902, 0.8862745, 0.65882355, 1)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.03529412, 0.0627451, 0.09803922, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 13
+text = "Выбери ветку: Урон, Толчок или Дальность. Общий максимум — уровень 10."
+
+[node name="Upgrades" type="HFlowContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 8
+[node name="EquipRow" type="HBoxContainer" parent="Content"]
+layout_mode = 2
+
+[node name="Target" type="Label" parent="Content/EquipRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "Заменит: свободный слот"
+
+[node name="Equip" type="Button" parent="Content/EquipRow"]
+layout_mode = 2
+text = "Поставить / заменить"
+
+[node name="Remove" type="Button" parent="Content/EquipRow"]
+layout_mode = 2
+text = "Убрать с Q"
+

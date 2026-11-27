@@ -1,0 +1,7 @@
+{
+  "id": "mint",
+  "name": "Мятный кот",
+  "color": "#59e6ba",
+  "price": 400,
+  "scene": "res://Skins/Mint/Mint.tscn"
+}

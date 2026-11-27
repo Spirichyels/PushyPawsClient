@@ -1,0 +1,54 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://ui/ActionMenu/action_menu.gd" id="script"]
+[ext_resource type="PackedScene" path="res://ui/Bots/BotControls.tscn" id="bots"]
+[node name="ActionMenu" type="Panel"]
+custom_minimum_size = Vector2(180,32)
+clip_contents = true
+script = ExtResource("script")
+[node name="Header" type="HBoxContainer" parent="."]
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 284.0
+offset_bottom = 30.0
+theme_override_constants/separation = 4
+[node name="Title" type="Label" parent="Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+text = "Меню [M]"
+tooltip_text = "M — скрыть / показать всю панель. F2 — курсор для кнопок и изменения размера."
+theme_override_font_sizes/font_size = 14
+[node name="Collapse" type="Button" parent="Header"]
+layout_mode = 2
+focus_mode = 0
+text = "−"
+tooltip_text = "Свернуть все кнопки меню"
+[node name="Hide" type="Button" parent="Header"]
+layout_mode = 2
+focus_mode = 0
+text = "×"
+tooltip_text = "Скрыть всю панель меню"
+[node name="Actions" type="VBoxContainer" parent="."]
+offset_left = 8.0
+offset_top = 36.0
+offset_right = 280.0
+offset_bottom = 196.0
+theme_override_constants/separation = 6
+[node name="Shop" type="Button" parent="Actions"]
+custom_minimum_size = Vector2(272,34)
+layout_mode = 2
+focus_mode = 0
+text = "Способности / Магазин [B]"
+[node name="Skins" type="Button" parent="Actions"]
+custom_minimum_size = Vector2(272,34)
+layout_mode = 2
+focus_mode = 0
+text = "Скины котов [K]"
+[node name="Bots" parent="Actions" instance=ExtResource("bots")]
+custom_minimum_size = Vector2(272,34)
+layout_mode = 2
+[node name="Players" type="Button" parent="Actions"]
+custom_minimum_size = Vector2(272,34)
+layout_mode = 2
+focus_mode = 0
+text = "Таблица игроков [Tab]"

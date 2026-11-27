@@ -1,0 +1,10 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Script" path="res://Effects/PlayerStatus/player_status.gd" id="1"]
+[ext_resource type="PackedScene" path="res://Effects/Shield/Shield.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://Effects/Burning/Burning.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://Effects/Reflection/ReflectShield.tscn" id="4"]
+[node name="PlayerStatus" type="Node3D"]
+script = ExtResource("1")
+[node name="Shield" parent="." instance=ExtResource("2")]
+[node name="Burning" parent="." instance=ExtResource("3")]
+[node name="ReflectShield" parent="." instance=ExtResource("4")]

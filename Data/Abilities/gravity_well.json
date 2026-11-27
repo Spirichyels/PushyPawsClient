@@ -1,0 +1,171 @@
+{
+  "id": "gravity_well",
+  "name": "Гравитационная воронка",
+  "kind": "gravity_well",
+  "icon": "gravity_well",
+  "color": "#aa7aff",
+  "description": "Создаёт область, которая несколько секунд втягивает врагов к центру и периодически ранит их. На владельца не действует.",
+  "targeting": "area",
+  "levels": [
+    {
+      "damage": 0.5,
+      "knockback": 0.0,
+      "cooldown": 24.0,
+      "range": 20.0,
+      "radius": 1.5,
+      "duration": 1,
+      "tick_interval": 1,
+      "pull_speed": 2,
+      "cost": 110
+    },
+    {
+      "damage": 1.5,
+      "knockback": 0.0,
+      "cooldown": 23.73,
+      "range": 20.7,
+      "radius": 2,
+      "duration": 2,
+      "tick_interval": 1,
+      "pull_speed": 3,
+      "cost": 140
+    },
+    {
+      "damage": 3.0,
+      "knockback": 0.0,
+      "cooldown": 23.2,
+      "range": 21.5,
+      "radius": 3,
+      "duration": 3,
+      "tick_interval": 1,
+      "pull_speed": 4,
+      "cost": 190
+    },
+    {
+      "damage": 4.0,
+      "knockback": 0.0,
+      "cooldown": 22.4,
+      "range": 22.4,
+      "radius": 4,
+      "duration": 4,
+      "tick_interval": 1,
+      "pull_speed": 5,
+      "cost": 250
+    },
+    {
+      "damage": 5.0,
+      "knockback": 0.0,
+      "cooldown": 21.33,
+      "range": 23.4,
+      "radius": 5,
+      "duration": 4,
+      "tick_interval": 1,
+      "pull_speed": 6.0,
+      "cost": 310
+    },
+    {
+      "damage": 6.0,
+      "knockback": 0.0,
+      "cooldown": 20.0,
+      "range": 24.5,
+      "radius": 6,
+      "duration": 4,
+      "tick_interval": 1,
+      "pull_speed": 7,
+      "cost": 380
+    },
+    {
+      "damage": 8.0,
+      "knockback": 0.0,
+      "cooldown": 18.4,
+      "range": 25.7,
+      "radius": 7,
+      "duration": 4,
+      "tick_interval": 1,
+      "pull_speed": 8,
+      "cost": 460
+    },
+    {
+      "damage": 9.0,
+      "knockback": 0.0,
+      "cooldown": 16.53,
+      "range": 27.0,
+      "radius": 9,
+      "duration": 4,
+      "tick_interval": 1,
+      "pull_speed": 9,
+      "cost": 550
+    },
+    {
+      "damage": 10.0,
+      "knockback": 0.0,
+      "cooldown": 14.4,
+      "range": 28.4,
+      "radius": 10,
+      "duration": 4,
+      "tick_interval": 1,
+      "pull_speed": 10,
+      "cost": 650
+    },
+    {
+      "damage": 15.0,
+      "knockback": 0.0,
+      "cooldown": 12.0,
+      "range": 30.0,
+      "radius": 16,
+      "duration": 5,
+      "tick_interval": 1,
+      "pull_speed": 12,
+      "cost": 760
+    }
+  ],
+  "cast_time": 0.8,
+  "recovery_time": 0.28,
+  "cast_animation": "gather",
+  "movement_during_cast": 0.5,
+  "interrupt_on_knockback": true,
+  "interrupt_force_threshold": 300,
+  "cast_type": "cast",
+  "damage_multiplier": 1,
+  "upgrade_branches": [
+    {
+      "id": "damage",
+      "name": "Урон",
+      "fields": [
+        "damage"
+      ]
+    },
+    {
+      "id": "pull",
+      "name": "Притяжение и длительность",
+      "fields": [
+        "pull_speed",
+        "duration"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Дальность применения",
+      "fields": [
+        "range"
+      ]
+    },
+    {
+      "id": "area",
+      "name": "Радиус области",
+      "fields": [
+        "radius"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "cast_input": {
+    "aim": "surface",
+    "activation": "confirm"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "reflect_shield",
+  "name": "Зеркальный щит",
+  "kind": "reflect_shield",
+  "icon": "reflect_shield",
+  "color": "#ff3849",
+  "description": "Поднимает красный щит. Возвращает огненные шары, ударные волны и крюки, отражает цепную молнию, прямой удар рывка и замедление от подмены. Остальные попадания и урон среды действуют как обычно.",
+  "targeting": "self",
+  "cast_time": 0.16,
+  "recovery_time": 0.25,
+  "cast_animation": "gather",
+  "movement_during_cast": 0.88,
+  "levels": [
+    {
+      "cost": 80,
+      "cooldown": 55,
+      "duration": 4.0
+    },
+    {
+      "cost": 140,
+      "cooldown": 50,
+      "duration": 6.0
+    },
+    {
+      "cost": 190,
+      "cooldown": 46,
+      "duration": 7.0
+    },
+    {
+      "cost": 250,
+      "cooldown": 42,
+      "duration": 8.0
+    },
+    {
+      "cost": 310,
+      "cooldown": 39,
+      "duration": 9.0
+    },
+    {
+      "cost": 380,
+      "cooldown": 35,
+      "duration": 10.0
+    },
+    {
+      "cost": 460,
+      "cooldown": 30,
+      "duration": 11.0
+    },
+    {
+      "cost": 550,
+      "cooldown": 25,
+      "duration": 13.0
+    },
+    {
+      "cost": 650,
+      "cooldown": 20,
+      "duration": 15.1
+    },
+    {
+      "cost": 760,
+      "cooldown": 10,
+      "duration": 25.0
+    }
+  ],
+  "upgrade_branches": [
+    {
+      "id": "duration",
+      "name": "Длительность",
+      "fields": [
+        "duration"
+      ]
+    },
+    {
+      "id": "cooldown",
+      "name": "Перезарядка",
+      "fields": [
+        "cooldown"
+      ]
+    }
+  ],
+  "cast_input": {
+    "aim": "self",
+    "activation": "press"
+  }
+}

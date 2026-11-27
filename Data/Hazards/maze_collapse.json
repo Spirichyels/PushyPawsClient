@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "soften_start_seconds": 60,
+  "soften_interval_seconds": 15,
+  "soften_base_chance": 0.08,
+  "soften_edge_bonus": 0.45,
+  "all_breakable_seconds": 300,
+  "collapse_start_seconds": 300,
+  "collapse_interval_seconds": 5,
+  "collapse_batch": 24,
+  "warning_seconds": 4
+}

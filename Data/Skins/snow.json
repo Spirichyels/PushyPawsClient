@@ -1,0 +1,7 @@
+{
+  "id": "snow",
+  "name": "Снежный кот",
+  "color": "#f0f7ff",
+  "price": 350,
+  "scene": "res://Skins/Snow/Snow.tscn"
+}

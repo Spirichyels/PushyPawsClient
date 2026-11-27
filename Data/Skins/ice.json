@@ -1,0 +1,7 @@
+{
+  "id": "ice",
+  "scene": "res://Skins/Ice/Ice.tscn",
+  "name": "Ледяной кот",
+  "price": 400,
+  "color": "#63bfff"
+}

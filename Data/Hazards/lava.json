@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "damage_per_second": 36,
+  "tick_interval": 0.25,
+  "movement_multiplier": 0.5,
+  "contact_height": 2.2,
+  "linger_seconds": 0.5
+}

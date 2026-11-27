@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://Skins/Models/BaseCat.tscn" id="1"]
+[ext_resource type="Script" path="res://Skins/Models/skin_model.gd" id="2"]
+[node name="Rose" instance=ExtResource("1")]
+script = ExtResource("2")
+fur_color = Color(1.0, 0.513725, 0.74902, 1)

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+[node name="Nameplate" type="Node3D"]
+[node name="PlayerName" type="Label3D" parent="."]
+position = Vector3(0, 2.17, 0)
+billboard = 1
+font_size = 42
+outline_size = 9
+pixel_size = 0.004
+text = "Игрок"
+[node name="HealthBar" type="Label3D" parent="."]
+position = Vector3(0, 1.92, 0)
+billboard = 1
+font_size = 31
+outline_size = 8
+pixel_size = 0.003
+modulate = Color(0.65, 0.89, 0.55, 1)
+text = "▰▰▰▰▰▰▰▰▰▰  100/100"
+[node name="CastInfo" type="Label3D" parent="."]
+position=Vector3(0,2.6,0)
+billboard=1
+font_size=25
+outline_size=7
+pixel_size=0.0035
+visible=false
+[node name="CastIcon" type="Sprite3D" parent="."]
+position=Vector3(-0.65,2.6,0)
+billboard=1
+pixel_size=0.004
+visible=false

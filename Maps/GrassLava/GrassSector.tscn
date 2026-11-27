@@ -1,0 +1,9 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://Maps/GrassLava/grass_sector.gd" id="1"]
+[ext_resource type="Shader" path="res://Maps/GrassLava/sector.gdshader" id="2"]
+[sub_resource type="ShaderMaterial" id="material"]
+resource_local_to_scene = true
+shader = ExtResource("2")
+[node name="GrassSector" type="MeshInstance3D"]
+script = ExtResource("1")
+material_override = SubResource("material")

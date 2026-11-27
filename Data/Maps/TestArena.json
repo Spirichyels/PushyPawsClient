@@ -1,0 +1,10 @@
+{
+  "id": "TestArena",
+  "name": "Test Arena",
+  "kind": "scene",
+  "scene": "res://Maps/TestArena/TestArena.tscn",
+  "surface_y": 10.5,
+  "outer_radius": 10,
+  "spawn_radius": 3,
+  "description": "Сохранённая первоначальная тестовая арена."
+}

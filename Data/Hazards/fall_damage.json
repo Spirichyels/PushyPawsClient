@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "free_height": 4.0,
+  "damage_per_meter": 0.8,
+  "exponent": 1.0,
+  "maximum_damage": 20.0
+}

@@ -1,0 +1,17 @@
+{
+  "base_health": 100,
+  "health_per_round": 10,
+  "max_health": 250,
+  "default_rounds": 5,
+  "shield_damage_factor": 0.2,
+  "result_minimum_seconds": 2,
+  "countdown_seconds": 3,
+  "death_menu_delay": 2,
+  "air_control_factor": 0.5,
+  "scoring": {
+    "kill": 1,
+    "leader_kill": 2,
+    "win_divisor": 3,
+    "minimum_win": 2
+  }
+}

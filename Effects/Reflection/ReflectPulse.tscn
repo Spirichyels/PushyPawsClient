@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Effects/Reflection/reflect_pulse.gd" id="1"]
+
+[sub_resource type="StandardMaterial3D" id="Red"]
+resource_local_to_scene = true
+transparency = 1
+shading_mode = 0
+albedo_color = Color(1, 0.22, 0.28, 1)
+
+[sub_resource type="SphereMesh" id="Pulse"]
+radius = 0.94
+height = 1.88
+radial_segments = 24
+rings = 14
+
+[node name="ReflectPulse" type="MeshInstance3D"]
+cast_shadow = 0
+mesh = SubResource("Pulse")
+material_override = SubResource("Red")
+script = ExtResource("1")

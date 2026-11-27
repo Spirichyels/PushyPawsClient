@@ -1,0 +1,7 @@
+{
+  "id": "ocean",
+  "name": "Морской кот",
+  "color": "#279db8",
+  "price": 450,
+  "scene": "res://Skins/Ocean/Ocean.tscn"
+}

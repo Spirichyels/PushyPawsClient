@@ -1,0 +1,302 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://ui/Room/room_menu.gd" id="script"]
+[ext_resource type="Script" path="res://Client/local_server.gd" id="host"]
+[ext_resource type="PackedScene" path="res://ui/Controls/SkillBindings.tscn" id="bindings"]
+[sub_resource type="StyleBoxFlat" id="panel"]
+bg_color = Color(0.045, 0.07, 0.115, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.25, 0.47, 0.6, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_left = 16
+corner_radius_bottom_right = 16
+[node name="RoomMenu" type="CanvasLayer"]
+layer = 20
+script = ExtResource("script")
+[node name="LocalServer" type="Node" parent="."]
+script = ExtResource("host")
+[node name="Root" type="Control" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+[node name="Backdrop" type="ColorRect" parent="Root"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.015, 0.025, 0.05, 0.88)
+[node name="Panel" type="PanelContainer" parent="Root"]
+theme_override_styles/panel = SubResource("panel")
+[node name="Margin" type="MarginContainer" parent="Root/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_bottom = 18
+[node name="Scroll" type="ScrollContainer" parent="Root/Panel/Margin"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+[node name="Content" type="VBoxContainer" parent="Root/Panel/Margin/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+[node name="Title" type="Label" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+text = "PUSHY PAWS"
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(0.56, 0.85, 1, 1)
+[node name="Status" type="Label" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+text = "Создай комнату или подключись по IP и порту."
+autowrap_mode = 2
+custom_minimum_size = Vector2(0, 40)
+[node name="Connection" type="HBoxContainer" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 10
+[node name="IPLabel" type="Label" parent="Root/Panel/Margin/Scroll/Content/Connection"]
+layout_mode = 2
+text = "Адрес"
+autowrap_mode = 2
+[node name="Address" type="LineEdit" parent="Root/Panel/Margin/Scroll/Content/Connection"]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "IP, домен или wss://game.example.com/ws"
+tooltip_text = "Для IP/домена используется отдельный порт. В полном ws:// или wss:// URL порт и путь задаются самим URL."
+custom_minimum_size = Vector2(220, 42)
+[node name="PortLabel" type="Label" parent="Root/Panel/Margin/Scroll/Content/Connection"]
+layout_mode = 2
+text = "Порт"
+autowrap_mode = 2
+[node name="Port" type="SpinBox" parent="Root/Panel/Margin/Scroll/Content/Connection"]
+layout_mode = 2
+min_value = 1.0
+max_value = 65535.0
+value = 8000.0
+custom_minimum_size = Vector2(115, 42)
+[node name="Connect" type="Button" parent="Root/Panel/Margin/Scroll/Content/Connection"]
+layout_mode = 2
+text = "Подключиться"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Host" type="Button" parent="Root/Panel/Margin/Scroll/Content/Connection"]
+layout_mode = 2
+text = "Создать сервер"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Steam" type="HBoxContainer" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 10
+[node name="Public" type="Button" parent="Root/Panel/Margin/Scroll/Content/Steam"]
+layout_mode = 2
+text = "Steam: публичная"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Private" type="Button" parent="Root/Panel/Margin/Scroll/Content/Steam"]
+layout_mode = 2
+text = "Steam: приватная"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Browse" type="Button" parent="Root/Panel/Margin/Scroll/Content/Steam"]
+layout_mode = 2
+text = "Найти комнаты"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Lobbies" type="OptionButton" parent="Root/Panel/Margin/Scroll/Content/Steam"]
+layout_mode = 2
+size_flags_horizontal = 3
+[node name="Join" type="Button" parent="Root/Panel/Margin/Scroll/Content/Steam"]
+layout_mode = 2
+text = "Войти"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Invite" type="Button" parent="Root/Panel/Margin/Scroll/Content/Steam"]
+layout_mode = 2
+text = "Пригласить"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="SteamStatus" type="Label" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+text = "Steam проверяется при выборе режима. LAN работает отдельно."
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 14
+[node name="Identity" type="HBoxContainer" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 10
+[node name="Label" type="Label" parent="Root/Panel/Margin/Scroll/Content/Identity"]
+layout_mode = 2
+text = "Имя кота"
+autowrap_mode = 2
+[node name="Name" type="LineEdit" parent="Root/Panel/Margin/Scroll/Content/Identity"]
+layout_mode = 2
+size_flags_horizontal = 3
+max_length = 24
+custom_minimum_size = Vector2(180, 42)
+[node name="Save" type="Button" parent="Root/Panel/Margin/Scroll/Content/Identity"]
+layout_mode = 2
+text = "Сохранить имя"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Controls" type="OptionButton" parent="Root/Panel/Margin/Scroll/Content/Identity"]
+layout_mode = 2
+custom_minimum_size = Vector2(200, 42)
+[node name="Match" type="HBoxContainer" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 10
+[node name="MapLabel" type="Label" parent="Root/Panel/Margin/Scroll/Content/Match"]
+layout_mode = 2
+text = "Карта"
+autowrap_mode = 2
+[node name="Map" type="OptionButton" parent="Root/Panel/Margin/Scroll/Content/Match"]
+layout_mode = 2
+size_flags_horizontal = 3
+[node name="RoundsLabel" type="Label" parent="Root/Panel/Margin/Scroll/Content/Match"]
+layout_mode = 2
+text = "Раундов"
+autowrap_mode = 2
+[node name="Rounds" type="SpinBox" parent="Root/Panel/Margin/Scroll/Content/Match"]
+layout_mode = 2
+min_value = 1.0
+max_value = 50.0
+value = 5.0
+custom_minimum_size = Vector2(100, 42)
+[node name="Apply" type="Button" parent="Root/Panel/Margin/Scroll/Content/Match"]
+layout_mode = 2
+text = "Применить"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="MapDescription" type="Label" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+text = "GrassLava: трава сужается по секторам; лава опасна."
+autowrap_mode = 2
+[node name="Settings" type="HBoxContainer" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 10
+[node name="SensitivityLabel" type="Label" parent="Root/Panel/Margin/Scroll/Content/Settings"]
+layout_mode = 2
+text = "Обзор"
+autowrap_mode = 2
+[node name="Sensitivity" type="HSlider" parent="Root/Panel/Margin/Scroll/Content/Settings"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.5
+max_value = 5.0
+step = 0.1
+value = 2.0
+custom_minimum_size = Vector2(120, 35)
+[node name="SizeLabel" type="Label" parent="Root/Panel/Margin/Scroll/Content/Settings"]
+layout_mode = 2
+text = "Кнопки"
+autowrap_mode = 2
+[node name="ButtonScale" type="HSlider" parent="Root/Panel/Margin/Scroll/Content/Settings"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.8
+max_value = 1.4
+step = 0.05
+value = 1.0
+custom_minimum_size = Vector2(120, 35)
+[node name="Quality" type="OptionButton" parent="Root/Panel/Margin/Scroll/Content/Settings"]
+layout_mode = 2
+[node name="Display" type="HBoxContainer" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 10
+[node name="Label" type="Label" parent="Root/Panel/Margin/Scroll/Content/Display"]
+layout_mode = 2
+text = "Экран"
+autowrap_mode = 2
+[node name="Resolution" type="OptionButton" parent="Root/Panel/Margin/Scroll/Content/Display"]
+layout_mode = 2
+custom_minimum_size = Vector2(160, 40)
+[node name="Fullscreen" type="CheckButton" parent="Root/Panel/Margin/Scroll/Content/Display"]
+layout_mode = 2
+text = "Полный экран"
+[node name="Addresses" type="Label" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+text = ""
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 14
+[node name="PlayersTitle" type="Label" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+text = "Участники"
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 20
+[node name="Players" type="RichTextLabel" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 110)
+fit_content = true
+scroll_active = false
+mouse_filter = 2
+[node name="ResultTitle" type="Label" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+text = ""
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 23
+[node name="Results" type="RichTextLabel" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+fit_content = true
+scroll_active = false
+mouse_filter = 2
+[node name="Actions" type="HBoxContainer" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 10
+[node name="Ready" type="Button" parent="Root/Panel/Margin/Scroll/Content/Actions"]
+layout_mode = 2
+text = "Готов"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="AddBot" type="Button" parent="Root/Panel/Margin/Scroll/Content/Actions"]
+layout_mode = 2
+text = "+ Бот"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="RemoveBot" type="Button" parent="Root/Panel/Margin/Scroll/Content/Actions"]
+layout_mode = 2
+text = "− Мой бот"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="NewMatch" type="Button" parent="Root/Panel/Margin/Scroll/Content/Actions"]
+layout_mode = 2
+text = "Новый матч"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Return" type="Button" parent="Root/Panel/Margin/Scroll/Content/Actions"]
+layout_mode = 2
+text = "В игру / Наблюдать"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Disconnect" type="Button" parent="Root/Panel/Margin/Scroll/Content/Actions"]
+layout_mode = 2
+text = "Выйти из комнаты"
+custom_minimum_size = Vector2(0, 42)
+focus_mode = 0
+[node name="Help" type="Label" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+text = "WASD — движение • Shift — бег • Space — прыжок • ЛКМ — толчок • Q/E/R/F/C — способности • B — магазин • Tab — таблица • Esc — меню • F11 — полный экран"
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 14
+[node name="Toggle" type="Button" parent="."]
+text = "Меню / Esc"
+focus_mode = 0
+custom_minimum_size = Vector2(150, 40)
+
+[node name="Moderation" type="HBoxContainer" parent="Root/Panel/Margin/Scroll/Content"]
+layout_mode = 2
+visible = false
+[node name="Players" type="OptionButton" parent="Root/Panel/Margin/Scroll/Content/Moderation"]
+layout_mode = 2
+size_flags_horizontal = 3
+[node name="Kick" type="Button" parent="Root/Panel/Margin/Scroll/Content/Moderation"]
+layout_mode = 2
+text = "Исключить из комнаты"
+
+[node name="ResetWindows" type="Button" parent="Root/Panel/Margin/Scroll/Content/Settings"]
+layout_mode = 2
+text = "Сброс окон"
+focus_mode = 0
+
+[node name="SkillBindings" parent="Root/Panel/Margin/Scroll/Content" instance=ExtResource("bindings")]

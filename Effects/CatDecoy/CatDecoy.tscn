@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Effects/CatDecoy/cat_decoy_visual.gd" id="1"]
+[ext_resource type="PackedScene" path="res://blender/player_model.tscn" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="Tint"]
+resource_local_to_scene = true
+transparency = 1
+shading_mode = 0
+albedo_color = Color(1, 0.78, 0.35, 1)
+
+[sub_resource type="TorusMesh" id="Puff"]
+inner_radius = 0.91
+outer_radius = 1.045
+rings = 28
+ring_segments = 8
+
+[node name="CatDecoy" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Model" parent="." instance=ExtResource("2")]
+
+[node name="Ring" type="MeshInstance3D" parent="."]
+visible = false
+position = Vector3(0, 0.2, 0)
+cast_shadow = 0
+mesh = SubResource("Puff")
+material_override = SubResource("Tint")

@@ -1,0 +1,139 @@
+{
+  "id": "ice_lane",
+  "name": "Ледяная лужа",
+  "kind": "ice_lane",
+  "icon": "ice_lane",
+  "color": "#75e0ff",
+  "description": "Коты на льду резко разгоняются в прежнем направлении и могут прыгнуть, сохранив разгон в воздухе. Каждый враг получает урон при первом касании этой лужи. Лёд защищает от лавы и шипов.",
+  "targeting": "area",
+  "cast_time": 0.36,
+  "recovery_time": 0.25,
+  "cast_animation": "gather",
+  "movement_during_cast": 0.88,
+  "levels": [
+    {
+      "cost": 100,
+      "radius": 3,
+      "slide_bonus": 65,
+      "duration": 6,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 4
+    },
+    {
+      "cost": 140,
+      "radius": 4,
+      "slide_bonus": 75,
+      "duration": 7,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 5
+    },
+    {
+      "cost": 190,
+      "radius": 5,
+      "slide_bonus": 90,
+      "duration": 8,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 6
+    },
+    {
+      "cost": 250,
+      "radius": 6,
+      "slide_bonus": 105,
+      "duration": 9,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 7
+    },
+    {
+      "cost": 310,
+      "radius": 7,
+      "slide_bonus": 120,
+      "duration": 10,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 8
+    },
+    {
+      "cost": 380,
+      "radius": 8,
+      "slide_bonus": 140,
+      "duration": 12,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 10
+    },
+    {
+      "cost": 460,
+      "radius": 9,
+      "slide_bonus": 165,
+      "duration": 14,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 12
+    },
+    {
+      "cost": 550,
+      "radius": 10,
+      "slide_bonus": 190,
+      "duration": 17,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 14
+    },
+    {
+      "cost": 650,
+      "radius": 12,
+      "slide_bonus": 220,
+      "duration": 21,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 17
+    },
+    {
+      "cost": 760,
+      "radius": 15,
+      "slide_bonus": 260,
+      "duration": 30,
+      "range": 20,
+      "cooldown": 28,
+      "damage": 22
+    }
+  ],
+  "upgrade_branches": [
+    {
+      "id": "area",
+      "name": "Радиус лужи",
+      "fields": [
+        "radius"
+      ]
+    },
+    {
+      "id": "slide",
+      "name": "Сила скольжения",
+      "fields": [
+        "slide_bonus"
+      ]
+    },
+    {
+      "id": "duration",
+      "name": "Длительность льда и защиты",
+      "fields": [
+        "duration"
+      ]
+    },
+    {
+      "id": "damage",
+      "name": "Урон при входе",
+      "fields": [
+        "damage"
+      ]
+    }
+  ],
+  "cast_input": {
+    "aim": "surface",
+    "activation": "confirm"
+  }
+}

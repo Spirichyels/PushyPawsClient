@@ -1,0 +1,7 @@
+{
+  "id": "classic",
+  "scene": "res://Skins/Classic/Classic.tscn",
+  "name": "Классический кот",
+  "price": 0,
+  "color": "#e7aa5a"
+}

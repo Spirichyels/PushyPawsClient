@@ -1,0 +1,75 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://FirstPerson/first_person_paws.gd" id="script"]
+[ext_resource type="PackedScene" path="res://FirstPerson/Paw.tscn" id="paw"]
+[ext_resource type="Animation" path="res://FirstPerson/Animations/idle.tres" id="idle"]
+[ext_resource type="Animation" path="res://FirstPerson/Animations/shove.tres" id="shove"]
+[ext_resource type="Animation" path="res://FirstPerson/Animations/throw.tres" id="throw"]
+[ext_resource type="Animation" path="res://FirstPerson/Animations/gather.tres" id="gather"]
+[ext_resource type="Animation" path="res://FirstPerson/Animations/ward.tres" id="ward"]
+[ext_resource type="Animation" path="res://FirstPerson/Animations/dash.tres" id="dash"]
+[sub_resource type="AnimationLibrary" id="library"]
+_data = {
+&"idle": ExtResource("idle"),
+&"shove": ExtResource("shove"),
+&"throw": ExtResource("throw"),
+&"gather": ExtResource("gather"),
+&"ward": ExtResource("ward"),
+&"dash": ExtResource("dash")
+}
+[sub_resource type="Environment" id="environment"]
+background_mode = 0
+ambient_light_source = 3
+ambient_light_color = Color(1,1,1,1)
+ambient_light_energy = 0.7
+[sub_resource type="SphereMesh" id="orb"]
+radius = 0.5
+height = 1.0
+radial_segments = 16
+rings = 8
+[sub_resource type="StandardMaterial3D" id="glow"]
+resource_local_to_scene = true
+shading_mode = 0
+emission_enabled = true
+albedo_color = Color(0.8,0.9,1,1)
+emission = Color(0.8,0.9,1,1)
+[node name="FirstPersonPaws" type="CanvasLayer"]
+layer = 3
+visible = false
+script = ExtResource("script")
+[node name="Container" type="SubViewportContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+stretch = true
+[node name="Viewport" type="SubViewport" parent="Container"]
+handle_input_locally = false
+own_world_3d = true
+transparent_bg = true
+size = Vector2i(1280,720)
+render_target_update_mode = 0
+[node name="Environment" type="WorldEnvironment" parent="Container/Viewport"]
+environment = SubResource("environment")
+[node name="Camera" type="Camera3D" parent="Container/Viewport"]
+fov = 75.0
+near = 0.03
+current = true
+[node name="Light" type="DirectionalLight3D" parent="Container/Viewport"]
+rotation_degrees = Vector3(-25,-30,0)
+light_energy = 0.7
+[node name="Rig" type="Node3D" parent="Container/Viewport"]
+[node name="LeftPivot" type="Node3D" parent="Container/Viewport/Rig"]
+position = Vector3(-0.25,-0.30,-0.48)
+[node name="Paw" parent="Container/Viewport/Rig/LeftPivot" instance=ExtResource("paw")]
+[node name="RightPivot" type="Node3D" parent="Container/Viewport/Rig"]
+position = Vector3(0.25,-0.30,-0.48)
+[node name="Paw" parent="Container/Viewport/Rig/RightPivot" instance=ExtResource("paw")]
+scale = Vector3(-1,1,1)
+[node name="Glow" type="MeshInstance3D" parent="Container/Viewport/Rig"]
+position = Vector3(0,-0.12,-0.62)
+scale = Vector3(0.1,0.1,0.1)
+visible = false
+mesh = SubResource("orb")
+material_override = SubResource("glow")
+[node name="Animator" type="AnimationPlayer" parent="Container/Viewport/Rig"]
+libraries = {&"": SubResource("library")}
